@@ -3,11 +3,11 @@
     "emacs-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796608102,
-        "narHash": "sha256-3WPYf2q5XM+8xhoZKBxn22reHuK/fuENhfVfaztVT58=",
+        "lastModified": 1796788487,
+        "narHash": "sha256-mt9J5JkxJ9tOKl7PmVTjqEgv2U8u93LGBZAlsGmfFxQ=",
         "owner": "emacs-mirror",
         "repo": "emacs",
-        "rev": "4efa8317a2519a097a17ba187b6099bf99938270",
+        "rev": "3e3f6544507d27b9595b5778e4d318ae8c965107",
         "type": "github"
       },
       "original": {
@@ -34,11 +34,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796122893,
-        "narHash": "sha256-yWdn0ZJynCd2MH6Phnh4CBRNBgvkEQt07eGAvPh0yQ8=",
+        "lastModified": 1796459985,
+        "narHash": "sha256-AZFmkgxVzf8pAhn1IBXYyU2NJbHI5o0zg+6ptEIfHbA=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "0239e8531fa85b5e6c75eb4bac462c20a9aae230",
+        "rev": "81aaf405385a4a2b475fa9983647adf5e057f87b",
         "type": "github"
       },
       "original": {
